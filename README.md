@@ -8,7 +8,7 @@ Always open to interesting projects and conversations.
 <br>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0e0f0d?style=for-the-badge&logo=vercel&logoColor=c8f060)](https://portifolio-dev-v1.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/seu-linkedin)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/miguelmarquesdev/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contatomiguelmarquesdev@gmail.com)
 
 ---
