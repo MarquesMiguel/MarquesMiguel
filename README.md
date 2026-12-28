@@ -1,6 +1,7 @@
+## Hi, I'm Miguel 👋
+
 <img src="readmebanner.gif" width="100%" alt="Miguel Marques: Math and Earth Sciences at UFRJ, Competitions Team at UFRJ Analytica, focused on Math and AI. Open to undergraduate research.">
 
-## Hi, I'm Miguel 👋
 
 I study Mathematical and Earth Sciences at UFRJ, in Rio de Janeiro, Brazil. Mathematics is the core of what I do, and I point it toward AI and computing.
 
