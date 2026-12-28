@@ -31,4 +31,4 @@ Python · SQL · pandas · FastAPI · Flask · JavaScript · React · Git
 ### Say hi
 
 I'm looking for undergraduate research in AI and mathematics.<br>
-[LinkedIn](https://www.linkedin.com/in/miguelmcplacido/) · [Email](mailto:contatomiguelmarquesdev@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/miguelmcplacido/) · [Email](mailto:miguelmcplacido@gmail.com)
