@@ -1,4 +1,4 @@
-< img src="readmebanner.gif" width="100%" alt="Miguel Marques: Math and Earth Sciences at UFRJ, Competitions Team at UFRJ Analytica, focused on Math and AI. Open to undergraduate research.">
+<img src="readmebanner.gif" width="100%" alt="Miguel Marques: Math and Earth Sciences at UFRJ, Competitions Team at UFRJ Analytica, focused on Math and AI. Open to undergraduate research.">
 
 ## Hi, I'm Miguel 👋
 
